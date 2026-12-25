@@ -30,5 +30,5 @@ python3 scripts/generate-dummy-data.py      # 이 폴더에서 실행
 한글 파일명이라 URL 인코딩이 필요합니다 (사이트 쪽에서 `encodeURIComponent` 로 처리).
 
 ```
-https://raw.githubusercontent.com/aebonlee/materials/main/haleon/<파일명>
+https://raw.githubusercontent.com/dreamitbiz/materials/main/haleon/<파일명>
 ```

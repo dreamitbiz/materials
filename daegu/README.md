@@ -9,7 +9,7 @@
 ## 내려받기 주소
 
 ```
-https://raw.githubusercontent.com/aebonlee/materials/main/daegu/daegu-automation-lecture_v1.1_20260913.pptx
+https://raw.githubusercontent.com/dreamitbiz/materials/main/daegu/daegu-automation-lecture_v1.1_20260913.pptx
 ```
 
 ## 판본

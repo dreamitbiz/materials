@@ -22,7 +22,7 @@ OUT = "docs"
 os.makedirs(OUT, exist_ok=True)
 
 # ── 한글 폰트 ─────────────────────────────────────────────────
-FONT_URL = ("https://raw.githubusercontent.com/aebonlee/materials/main/"
+FONT_URL = ("https://raw.githubusercontent.com/dreamitbiz/materials/main/"
             "build-data/data/NanumGothic-Regular.ttf")
 FONT = "fonts/NanumGothic-Regular.ttf"
 os.makedirs("fonts", exist_ok=True)

@@ -346,7 +346,7 @@ bs_out.to_excel("parts/parts_usage_busan.xlsx", index=False)
 # 교재 [2-1] 이 fonts/NanumGothic-Regular.ttf 를 직접 읽으므로 그 경로에 둔다.
 os.makedirs("fonts", exist_ok=True)
 FONT_DST = "fonts/NanumGothic-Regular.ttf"
-FONT_URL = ("https://raw.githubusercontent.com/aebonlee/materials/main/"
+FONT_URL = ("https://raw.githubusercontent.com/dreamitbiz/materials/main/"
             "build-data/data/NanumGothic-Regular.ttf")
 if not os.path.exists(FONT_DST):
     found = glob.glob("/usr/share/fonts/truetype/nanum/NanumGothic*.ttf")

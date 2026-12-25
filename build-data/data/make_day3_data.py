@@ -25,7 +25,7 @@ rng = np.random.default_rng(SEED)
 SR = 16000
 
 # ── 한글 폰트 ─────────────────────────────────────────────────
-FONT_URL = ("https://raw.githubusercontent.com/aebonlee/materials/main/"
+FONT_URL = ("https://raw.githubusercontent.com/dreamitbiz/materials/main/"
             "build-data/data/NanumGothic-Regular.ttf")
 os.makedirs("fonts", exist_ok=True)
 FONT = "fonts/NanumGothic-Regular.ttf"
